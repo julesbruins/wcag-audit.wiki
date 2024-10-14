@@ -15,9 +15,14 @@ De dingen die wel positief uit de test kwamen waren de volgende:
 * Gebruikt ARIA-rollen alleen op compatibele elementen.
 * Afbeeldingselementen hebben geen [alt]-attributen die overbodige tekst zijn.
 
-<img width="1440" alt="lighthouse test" src="https://github.com/user-attachments/assets/b3c92635-bb30-4da5-a93f-8926db809a0a">
-2) handmatige test
+## **2) handmatige test**
 * De tab toets werkt op het begin prima. Het gaat het navigatie menu langs. Alleen na het navigatie menu is het eerst dat geselecteerd wordt de naam van het YouTube account van de video en alle elementen die hierin geselecteerd kunnen worden zoals de naam van de video, het kopiëren van de link, het afspelen op YouTube etc. Daarna na deze 3 video's gaat die gelijk door naar de links in de footer. 
 * Er worden in de site geen [h1] t/m [h6] gebruikt. 
+* Er wordt op de site niks beschreven over de default setting van de browser en er staat dus geen :focus in de code.
+*
+
+
+<img width="1440" alt="lighthouse test" src="https://github.com/user-attachments/assets/b3c92635-bb30-4da5-a93f-8926db809a0a">
+
 
 
