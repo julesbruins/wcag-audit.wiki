@@ -2,7 +2,7 @@
 Ik heb de website [Meer dan Bloemen](https://meerdanbloemen.com/) bekeken. 
 
 ## **1) lighthouse test**
-Uit de lichthouse test kwam een accessibility score van 85. De drie dingen die de test aangaf die niet correct waren was ten eerste het feit dat de [frame] of [iframe] elementen geen titel hadden. De tweede foutmelding was dat de links geen titel hadden. Als laatst was het kleurencontrast niet groot genoeg.
+Uit de lichthouse test kwam een accessibility score van 80. De drie dingen die de test aangaf die niet correct waren was ten eerste het feit dat de [frame] of [iframe] elementen geen titel hadden. De tweede foutmelding was dat de links geen titel hadden. Als laatst was het kleurencontrast niet groot genoeg.
 
 De [frame] en [iframe] elementen kan ik heel simpel gewoon een titel geven. Ditzelfde geldt voor de links zonder titel. Om het kleuren contrast te fixen kan ik de tekst groter maken (wat denk ik niet het probleem oplost, want de font is al groot) dus dan moet de kleur donkerder.
 
